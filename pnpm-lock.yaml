@@ -43,14 +43,14 @@ importers:
         specifier: 10.10.0
         version: 10.10.0
       eslint-config-prettier:
-        specifier: 10.1.8
-        version: 10.1.8(eslint@10.10.0)
+        specifier: 10.1.9
+        version: 10.1.9(eslint@10.10.0)
       eslint-plugin-n:
         specifier: 18.3.0
         version: 18.3.0(eslint@10.10.0)(ts-declaration-location@1.0.7(typescript@5.9.2))(typescript@5.9.2)
       eslint-plugin-prettier:
         specifier: 5.5.6
-        version: 5.5.6(eslint-config-prettier@10.1.8(eslint@10.10.0))(eslint@10.10.0)(prettier@3.9.6)
+        version: 5.5.6(eslint-config-prettier@10.1.9(eslint@10.10.0))(eslint@10.10.0)(prettier@3.9.6)
       execa:
         specifier: 9.6.1
         version: 9.6.1
@@ -1051,8 +1051,8 @@ packages:
     peerDependencies:
       eslint: '>=6.0.0'
 
-  eslint-config-prettier@10.1.8:
-    resolution: {integrity: sha512-82GZUjRS0p/jganf6q1rEO25VSoHH0hKPCTrgillPjdI/3bgBhAE1QzHrHTizjpRvy6pGAvKjDJtk2pF9NDq8w==}
+  eslint-config-prettier@10.1.9:
+    resolution: {integrity: sha512-JnOR0K4u67CWOiSS3vaduGlLUWS32lGiyglMIV6AyvK9DBRpS+QhR2ESKaUe2eWGRsdVmrxy77yaOk2hzDa4Bg==}
     hasBin: true
     peerDependencies:
       eslint: '>=7.0.0'
@@ -3380,7 +3380,7 @@ snapshots:
       eslint: 10.10.0
       semver: 7.7.2
 
-  eslint-config-prettier@10.1.8(eslint@10.10.0):
+  eslint-config-prettier@10.1.9(eslint@10.10.0):
     dependencies:
       eslint: 10.10.0
 
@@ -3406,14 +3406,14 @@ snapshots:
       ts-declaration-location: 1.0.7(typescript@5.9.2)
       typescript: 5.9.2
 
-  eslint-plugin-prettier@5.5.6(eslint-config-prettier@10.1.8(eslint@10.10.0))(eslint@10.10.0)(prettier@3.9.6):
+  eslint-plugin-prettier@5.5.6(eslint-config-prettier@10.1.9(eslint@10.10.0))(eslint@10.10.0)(prettier@3.9.6):
     dependencies:
       eslint: 10.10.0
       prettier: 3.9.6
       prettier-linter-helpers: 1.0.1
       synckit: 0.11.13
     optionalDependencies:
-      eslint-config-prettier: 10.1.8(eslint@10.10.0)
+      eslint-config-prettier: 10.1.9(eslint@10.10.0)
 
   eslint-scope@9.1.2:
     dependencies:
