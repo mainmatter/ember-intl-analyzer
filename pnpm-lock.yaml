@@ -50,7 +50,7 @@ importers:
         version: 18.3.0(eslint@10.10.0)(ts-declaration-location@1.0.7(typescript@5.9.2))(typescript@5.9.2)
       eslint-plugin-prettier:
         specifier: 5.5.7
-        version: 5.5.7(eslint-config-prettier@10.1.9(eslint@10.10.0))(eslint@10.10.0)(prettier@3.9.6)
+        version: 5.5.7(eslint-config-prettier@10.1.9(eslint@10.10.0))(eslint@10.10.0)(prettier@3.9.10)
       execa:
         specifier: 9.6.1
         version: 9.6.1
@@ -58,8 +58,8 @@ importers:
         specifier: 15.15.0
         version: 15.15.0
       prettier:
-        specifier: 3.9.6
-        version: 3.9.6
+        specifier: 3.9.10
+        version: 3.9.10
       release-plan:
         specifier: 0.18.0
         version: 0.18.0
@@ -1839,8 +1839,8 @@ packages:
     resolution: {integrity: sha512-SxToR7P8Y2lWmv/kTzVLC1t/GDI2WGjMwNhLLE9qtH8Q13C+aEmuRlzDst4Up4s0Wc8sF2M+J57iB3cMLqftfg==}
     engines: {node: '>=6.0.0'}
 
-  prettier@3.9.6:
-    resolution: {integrity: sha512-OpN0zzVdiaiAhxpuuj5efpIS4sY9j7bY6uR5mnj5yPzGkdkjNKSJeUThPb60Jw29QuAZgA4o+/iB49kFiaBX6g==}
+  prettier@3.9.10:
+    resolution: {integrity: sha512-skGHTH1Yb9QvaTC4hWnRTzEYtCpApF0UMBPz+t/0ZPzP8ihefo/btKd+QA7pUE0fEwA1SbS/NmhyEcstdXOIdA==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -3411,10 +3411,10 @@ snapshots:
       ts-declaration-location: 1.0.7(typescript@5.9.2)
       typescript: 5.9.2
 
-  eslint-plugin-prettier@5.5.7(eslint-config-prettier@10.1.9(eslint@10.10.0))(eslint@10.10.0)(prettier@3.9.6):
+  eslint-plugin-prettier@5.5.7(eslint-config-prettier@10.1.9(eslint@10.10.0))(eslint@10.10.0)(prettier@3.9.10):
     dependencies:
       eslint: 10.10.0
-      prettier: 3.9.6
+      prettier: 3.9.10
       prettier-linter-helpers: 1.0.1
       synckit: 0.12.3
     optionalDependencies:
@@ -4223,7 +4223,7 @@ snapshots:
     dependencies:
       fast-diff: 1.3.0
 
-  prettier@3.9.6: {}
+  prettier@3.9.10: {}
 
   pretty-ms@9.2.0:
     dependencies:
